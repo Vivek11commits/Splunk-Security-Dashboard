@@ -1,0 +1,4 @@
+index=security_dashboard
+| search event_type="Failed Login" OR event_type="Multiple Failed Logins" OR event_type="Password Spraying" OR event_type="Credential Stuffing"
+| table time hostname username event_id event_type source_ip destination_ip severity action
+| sort - time

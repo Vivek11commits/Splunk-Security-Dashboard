@@ -1,0 +1,3 @@
+index=security_dashboard
+| table time hostname username event_type source_ip destination_ip process_name mitre_technique severity action
+| sort - time

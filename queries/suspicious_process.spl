@@ -1,0 +1,4 @@
+index=security_dashboard
+| search process_name="mshta.exe" OR process_name="rundll32.exe" OR process_name="regsvr32.exe" OR process_name="certutil.exe" OR process_name="bitsadmin.exe" OR process_name="wevtutil.exe"
+| table time hostname username event_type process_name source_ip destination_ip severity action
+| sort - time

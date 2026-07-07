@@ -1,0 +1,3 @@
+index=security_dashboard
+| stats count by event_type
+| sort - count

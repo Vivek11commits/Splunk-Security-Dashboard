@@ -1,0 +1,51 @@
+time,hostname,username,event_id,event_type,process_name,source_ip,destination_ip,severity,action,mitre_technique
+2026-07-10 09:00:12,WIN-001,administrator,4625,Failed Login,lsass.exe,185.244.25.10,10.0.0.10,Medium,Detected,T1110
+2026-07-10 09:02:34,WIN-002,administrator,4625,Failed Login,lsass.exe,185.244.25.10,10.0.0.11,Medium,Detected,T1110
+2026-07-10 09:05:17,WIN-003,administrator,4740,Account Lockout,lsass.exe,185.244.25.10,10.0.0.12,High,Blocked,T1110
+2026-07-10 09:08:46,WIN-004,john,4624,Successful Login After Failures,winlogon.exe,185.244.25.10,10.0.0.13,Critical,Blocked,T1078
+2026-07-10 09:11:22,WIN-005,finance,4625,Password Spraying,lsass.exe,203.0.113.20,10.0.0.14,High,Detected,T1110.003
+2026-07-10 09:14:57,WIN-006,hruser,4625,Credential Stuffing,chrome.exe,198.51.100.40,10.0.0.15,Critical,Blocked,T1110.004
+2026-07-10 09:17:30,WIN-007,admin,4625,RDP Brute Force,lsass.exe,45.155.205.18,10.0.0.16,Critical,Blocked,T1110
+2026-07-10 09:20:44,WIN-008,vpnuser,4625,VPN Login Failure,vpnsvc.exe,103.145.13.90,10.0.0.17,Medium,Detected,T1110
+2026-07-10 09:23:16,WIN-009,support,4625,SSH Brute Force,sshd.exe,103.45.66.88,10.0.0.18,High,Blocked,T1110
+2026-07-10 09:26:58,WIN-010,domain_admin,4625,Multiple Failed Logins,lsass.exe,185.244.25.91,10.0.0.19,Critical,Blocked,T1110
+2026-07-10 09:30:11,WIN-011,alice,1,PowerShell Attack,powershell.exe,10.0.0.20,185.244.25.50,Critical,Blocked,T1059.001
+2026-07-10 09:33:27,WIN-012,bob,1,Encoded PowerShell,powershell.exe,10.0.0.21,203.0.113.60,Critical,Blocked,T1027
+2026-07-10 09:36:42,WIN-013,charlie,1,Download Cradle,powershell.exe,10.0.0.22,198.51.100.70,Critical,Blocked,T1105
+2026-07-10 09:39:58,WIN-014,david,1,Certutil Download,certutil.exe,10.0.0.23,185.244.25.80,High,Detected,T1105
+2026-07-10 09:43:14,WIN-015,emma,1,MSHTA Execution,mshta.exe,10.0.0.24,203.0.113.90,Critical,Blocked,T1218.005
+2026-07-10 09:46:31,WIN-016,frank,1,Rundll32 Execution,rundll32.exe,10.0.0.25,198.51.100.100,High,Detected,T1218.011
+2026-07-10 09:49:47,WIN-017,grace,1,Regsvr32 Execution,regsvr32.exe,10.0.0.26,185.244.25.110,Critical,Blocked,T1218.010
+2026-07-10 09:53:05,WIN-018,henry,1,WMI Execution,wmic.exe,10.0.0.27,0.0.0.0,High,Detected,T1047
+2026-07-10 09:56:22,WIN-019,irene,1,BITSAdmin Download,bitsadmin.exe,10.0.0.28,203.0.113.120,High,Blocked,T1197
+2026-07-10 09:59:40,WIN-020,jack,1,Suspicious PowerShell,powershell.exe,10.0.0.29,185.244.25.130,Critical,Blocked,T1059.001
+2026-07-10 10:03:12,WIN-021,alice,314,Malware Detection,malware.exe,10.0.0.30,203.0.113.140,Critical,Blocked,T1204
+2026-07-10 10:06:28,WIN-022,bob,315,Trojan Detection,trojan.exe,10.0.0.31,198.51.100.150,Critical,Blocked,T1204
+2026-07-10 10:09:45,WIN-023,charlie,316,RAT Detection,rat.exe,10.0.0.32,185.244.25.160,Critical,Blocked,T1219
+2026-07-10 10:13:02,WIN-024,david,317,Ransomware Detection,encryptor.exe,10.0.0.33,203.0.113.170,Critical,Blocked,T1486
+2026-07-10 10:16:19,WIN-025,emma,318,IOC Match,scanner.exe,10.0.0.34,198.51.100.180,High,Detected,T1588
+2026-07-10 10:19:37,WIN-026,frank,319,Suspicious Process,rundll32.exe,10.0.0.35,185.244.25.190,High,Detected,T1218.011
+2026-07-10 10:22:54,WIN-027,grace,320,File Encryption,encryptor.exe,10.0.0.36,203.0.113.200,Critical,Blocked,T1486
+2026-07-10 10:26:11,WIN-028,henry,321,Microsoft Defender Alert,MpCmdRun.exe,10.0.0.37,0.0.0.0,High,Detected,T1562
+2026-07-10 10:29:29,WIN-029,irene,322,Malware Quarantined,MsMpEng.exe,10.0.0.38,0.0.0.0,Medium,Resolved,T1562
+2026-07-10 10:32:46,WIN-030,jack,323,C2 Communication,svchost.exe,10.0.0.39,185.244.25.210,Critical,Blocked,T1071
+2026-07-10 10:36:08,WIN-031,alice,6416,USB Connected,explorer.exe,10.0.0.40,0.0.0.0,Low,Detected,T1091
+2026-07-10 10:39:26,WIN-032,bob,6419,USB Removed,explorer.exe,10.0.0.41,0.0.0.0,Low,Allowed,T1091
+2026-07-10 10:42:43,WIN-033,charlie,4663,Sensitive File Copy,explorer.exe,10.0.0.42,0.0.0.0,High,Detected,T1005
+2026-07-10 10:46:01,WIN-034,david,4663,Data Exfiltration,7z.exe,10.0.0.43,198.51.100.220,Critical,Blocked,T1020
+2026-07-10 10:49:18,WIN-035,emma,13,Registry Persistence,reg.exe,10.0.0.44,0.0.0.0,Critical,Detected,T1547.001
+2026-07-10 10:52:35,WIN-036,frank,22,DNS Query,powershell.exe,10.0.0.45,203.0.113.230,Medium,Detected,T1071
+2026-07-10 10:55:53,WIN-037,grace,3,Network Connection,powershell.exe,10.0.0.46,185.244.25.240,Medium,Detected,T1046
+2026-07-10 10:59:10,WIN-038,henry,4663,Archive Creation,7z.exe,10.0.0.47,0.0.0.0,High,Detected,T1560
+2026-07-10 11:02:28,WIN-039,irene,4660,File Deletion,cmd.exe,10.0.0.48,0.0.0.0,Medium,Detected,T1070.004
+2026-07-10 11:05:45,WIN-040,jack,1102,Event Log Cleared,wevtutil.exe,10.0.0.49,0.0.0.0,Critical,Blocked,T1070.001
+2026-07-10 11:09:02,WIN-041,alice,4672,Privilege Escalation,lsass.exe,10.0.0.50,0.0.0.0,Critical,Blocked,T1078
+2026-07-10 11:12:20,WIN-042,bob,4624,Administrator Login,winlogon.exe,10.0.0.51,0.0.0.0,Medium,Allowed,T1078
+2026-07-10 11:15:37,WIN-043,charlie,7045,Service Creation,sc.exe,10.0.0.52,0.0.0.0,High,Detected,T1543
+2026-07-10 11:18:55,WIN-044,david,4688,Suspicious Process Launch,cmd.exe,10.0.0.53,0.0.0.0,Medium,Detected,T1059.003
+2026-07-10 11:22:13,WIN-045,emma,4798,Account Discovery,net.exe,10.0.0.54,0.0.0.0,Medium,Detected,T1087
+2026-07-10 11:25:30,WIN-046,frank,4104,PowerShell Script Block,powershell.exe,10.0.0.55,0.0.0.0,High,Detected,T1059.001
+2026-07-10 11:28:48,WIN-047,grace,4698,Scheduled Task Created,schtasks.exe,10.0.0.56,0.0.0.0,High,Detected,T1053
+2026-07-10 11:32:05,WIN-048,henry,5157,Firewall Blocked Connection,firewall.exe,10.0.0.57,185.244.25.250,Medium,Blocked,T1562
+2026-07-10 11:35:23,WIN-049,irene,9999,Threat Intelligence Match,splunkd.exe,10.0.0.58,203.0.113.250,Critical,Blocked,T1588
+2026-07-10 11:38:40,WIN-050,socadmin,9001,Security Dashboard Summary,splunkd.exe,10.0.0.59,0.0.0.0,Low,Reported,T1595

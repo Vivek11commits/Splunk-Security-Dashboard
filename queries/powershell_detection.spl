@@ -1,0 +1,4 @@
+index=security_dashboard
+| search process_name="powershell.exe" OR event_type="PowerShell Attack" OR event_type="Encoded PowerShell"
+| table time hostname username event_type process_name source_ip destination_ip severity action
+| sort - time

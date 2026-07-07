@@ -1,0 +1,2 @@
+index=security_dashboard
+| stats count as Total_Events count(eval(severity="Critical")) as Critical count(eval(severity="High")) as High count(eval(action="Blocked")) as Blocked count(eval(action="Detected")) as Detected count(eval(action="Allowed")) as Allowed

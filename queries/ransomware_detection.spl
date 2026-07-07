@@ -1,0 +1,4 @@
+index=security_dashboard
+| search event_type="Ransomware Detection" OR event_type="File Encryption"
+| table time hostname username event_type process_name destination_ip severity action mitre_technique
+| sort - time

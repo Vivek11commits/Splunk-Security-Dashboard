@@ -1,0 +1,4 @@
+index=security_dashboard
+| search event_type="USB Connected" OR event_type="USB Removed" OR event_type="Sensitive File Copy"
+| table time hostname username event_id event_type process_name severity action
+| sort - time
